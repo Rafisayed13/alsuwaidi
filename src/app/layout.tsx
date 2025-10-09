@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Al suwaidi international garage",
-  description: "Suwaidi garage",
+  title: "Al Suwaidi Auto Repair Garage",
+  description: "Al Suwaidi Auto Repair Garage - Best garage repair in Dubai. Expert car services, maintenance, and more.",
 };
 
 export default function RootLayout({

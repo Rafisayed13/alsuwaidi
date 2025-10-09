@@ -7,19 +7,19 @@ export default function Home() {
   return (
     <>
       <Head>
-  <title>Al Suwaidi International Garage | Dubai Car Repair & Service</title>
-  <meta name="description" content="Al Suwaidi International Garage in Dubai offers expert car repair, maintenance, AC service, exhaust repair, and more. Trusted automotive professionals for all makes and models." />
-  <meta name="keywords" content="Dubai garage, car repair Dubai, car service Dubai, auto repair, AC service, exhaust repair, brake service, oil change, Umm Ramool garage, Al Suwaidi International Garage" />
-  <meta name="author" content="Al Suwaidi International Garage" />
+  <title>Al Suwaidi Auto Repair Garage | Dubai Car Repair & Service</title>
+  <meta name="description" content="Best auto repair garage in Dubai. Expert car repair, maintenance, AC service, exhaust repair, and more. Trusted automotive professionals for all makes and models." />
+  <meta name="keywords" content="Dubai garage, car repair Dubai, car service Dubai, auto repair, AC service, exhaust repair, brake service, oil change, Umm Ramool garage, Al Suwaidi Auto Repair Garage" />
+  <meta name="author" content="Al Suwaidi Auto Repair Garage" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="Al Suwaidi International Garage | Dubai Car Repair & Service" />
+  <meta property="og:title" content="Al Suwaidi Auto Repair Garage | Dubai Car Repair & Service" />
   <meta property="og:description" content="Expert car repair and maintenance in Dubai. Engine, AC, exhaust, brakes, and more. Trusted by customers for quality and service." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://alsuwaidigarge.com" />
   <meta property="og:image" content="/logoalsaud.png" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Al Suwaidi International Garage | Dubai Car Repair & Service" />
+  <meta name="twitter:title" content="Al Suwaidi Auto Repair Garage | Dubai Car Repair & Service" />
   <meta name="twitter:description" content="Expert car repair and maintenance in Dubai. Engine, AC, exhaust, brakes, and more." />
   <meta name="twitter:image" content="/logoalsaud.png" />
   <link rel="canonical" href="https://alsuwaidigarge.com" />
@@ -30,7 +30,7 @@ export default function Home() {
       <nav className="w-full bg-gray-950 bg-opacity-90 fixed top-0 left-0 z-20 shadow-md">
         <div className="container mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between">
           <div className="flex items-center gap-2 mb-2 sm:mb-0">
-            <span className="text-lg sm:text-xl font-extrabold text-red-600 tracking-wide">Al Suwaidi International Garage</span>
+            <span className="text-lg sm:text-xl font-extrabold text-red-600 tracking-wide">Al Suwaidi Auto Repair Garage</span>
           </div>
           <ul className="flex flex-wrap gap-4 sm:gap-6 text-base font-medium">
             <li><a href="#" className="hover:text-red-500 transition-colors">Home</a></li>
@@ -52,7 +52,7 @@ export default function Home() {
           />
           <div className="relative z-10 px-4 sm:px-8">
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-4 leading-tight tracking-wider">
-              Al Suwaidi International Garage
+              Al Suwaidi Auto Repair Garage
             </h1>
               <p className="text-lg md:text-2xl font-light mb-8 max-w-3xl mx-auto text-white">
                 Your Trusted Partner for Professional Car Care in Dubai.
@@ -72,9 +72,9 @@ export default function Home() {
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-red-600 mb-6">About Our Garage</h2>
             <p className="text-lg sm:text-xl max-w-4xl mx-auto leading-relaxed">
-              Welcome to Al Suwaidi International Garage, recognized as one of the <strong>best garage repair shops in Dubai</strong> for all your automotive needs. We specialize in <strong>car repair Dubai</strong>, <strong>car service Dubai</strong>, and <strong>auto maintenance</strong> for all makes and models. Our certified and experienced technicians use state-of-the-art diagnostic equipment to ensure your vehicle is running at its best.<br /><br />
+              Welcome to Al Suwaidi Auto Repair Garage, recognized as one of the <strong>best garage repair shops in Dubai</strong> for all your automotive needs. We specialize in <strong>car repair Dubai</strong>, <strong>car service Dubai</strong>, and <strong>auto maintenance</strong> for all makes and models. Our certified and experienced technicians use state-of-the-art diagnostic equipment to ensure your vehicle is running at its best.<br /><br />
               Whether you need <strong>engine repair</strong>, <strong>brake service</strong>, <strong>AC repair</strong>, <strong>exhaust replacement</strong>, or <strong>oil change</strong>, we deliver top-tier automotive services with a focus on quality, transparency, and customer satisfaction. From routine maintenance to complex repairs, we handle every job with the utmost professionalism.<br /><br />
-              Choose Al Suwaidi International Garage for reliable, affordable, and expert car care in Dubai. Experience why our customers rate us as the <strong>best garage in Umm Ramool Dubai</strong> and trust us for their <strong>car repair and service</strong> needs.
+              Choose Al Suwaidi Auto Repair Garage for reliable, affordable, and expert car care in Dubai. Experience why our customers rate us as the <strong>best garage in Umm Ramool Dubai</strong> and trust us for their <strong>car repair and service</strong> needs.
             </p>
           </div>
         </section>
@@ -268,7 +268,7 @@ export default function Home() {
       {/* Footer Section */}
       <footer className="bg-gray-950 py-8 text-center text-gray-500">
   <div className="container mx-auto px-4">
-          <p>© {new Date().getFullYear()} Al Suwaidi International Garage. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} Al Suwaidi Auto Repair Garage. All Rights Reserved.</p>
         </div>
       </footer>
       {/* WhatsApp Floating Button */}
